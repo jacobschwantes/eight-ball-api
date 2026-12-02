@@ -47,9 +47,10 @@
     "wrangler": "^4.162.0"
   },
   "overrides": {
-    "tar": "7.5.21",
     "body-parser": "2.4.0",
     "source-map-js": "1.2.2",
-    "brace-expansion@1": "1.1.21"
+    "brace-expansion@1": "1.1.21",
+    "ws": "8.23.1",
+    "terser": "5.51.4"
   }
 }
